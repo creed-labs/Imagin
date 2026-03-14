@@ -1,8 +1,5 @@
 # 🧠 Imagin -- Muffin vs Chihuahua Classifier
 
-**Check releases for the model zip file** 
- https://github.com/creed-labs/Imagin/releases/tag/beta_v.1
-
 A **data-centric AI project** developed for the **3LC X Sphere Hive AI
 Hackathon**.
 
@@ -11,6 +8,11 @@ distinguishes between **muffins 🧁 and chihuahuas 🐕** using a
 **ResNet‑18 model**, while improving performance through **data‑centric
 techniques** instead of modifying the model architecture.
 
+------------------------------------------------------------------------
+# Check releases for the Model zip file 
+
+ link : https://github.com/creed-labs/Imagin/releases/tag/beta_v.1
+ 
 ------------------------------------------------------------------------
 
 # 👥 Team
